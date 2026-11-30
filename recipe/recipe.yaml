@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.1.1"
+  version: "3.1.2"
 
 package:
   name: pandas
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pandas/pandas-${{ version }}.tar.gz
-  sha256: 05fed3e3b7c99b226f160e29d7d6cb7ef39638c758cbfe42b3f24ba34f04b859
+  sha256: 66c6613dbc2b5e47c1e716d8b74e78849e19ec8ef61b60d4752e725bf61e758b
 
 build:
-  number: 1
+  number: 0
   script:
     - if: ppc64le
       then: export PYTHONUNBUFFERED=1
